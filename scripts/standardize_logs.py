@@ -46,3 +46,4 @@ df = df.drop_duplicates()
 output_path = "C:/Users/hemalatha/Desktop/attest-eda/data/standardized_logs.csv"
 df.to_csv(output_path, index=False)
 print(f"\nStandardized logs saved to:{output_path}")
+
